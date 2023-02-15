@@ -39,7 +39,7 @@ After deploying GraphDB, create an initial tenant with a name of your choice (fo
 
 
 
-# Steps
+## Steps
 
 1. Create Docker Registry Secret
 To create the Docker registry secret, run the following kubectl command:
