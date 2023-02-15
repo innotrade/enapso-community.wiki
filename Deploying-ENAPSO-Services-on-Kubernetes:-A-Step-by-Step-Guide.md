@@ -1,13 +1,22 @@
 # Introduction
-This guide provides step-by-step instructions for deploying SDK services on a Kubernetes platform. The process involves acquiring a secret access token from your team, setting up the required config map file, applying the YAML file for deployments and services, and setting up the ingress rules.
+This guide provides step-by-step instructions for deploying ENAPSO services on a Kubernetes platform. The process involves acquiring a secret access token from your team, setting up the required config map file, applying the YAML file for deployments and services, and setting up the ingress rules.
+
+To follow this guide, you will need to have the following files in a separate "Onprem-resources" folder at the root of the repository:
+* enapso-config.yaml
+* enapso-deploy-svc.yaml
+* enapso-ing.yaml (if using ingress)
+
+Make sure to adjust the data in the enapso-config.yaml file according to your setup.
+
+
 
 ## Prerequisites
 - Access to a Kubernetes platform
 - Knowledge of kubectl command line tool
 - Docker registry access token
-- Config map file enapso-config.yaml
-- YAML file for deployments and services sdk-deploy-svc.yaml
-- Ingress rules file sdk-ing.yaml (if using ingress)
+- Config map file Onprem-resources/enapso-config.yaml
+- YAML file for deployments and services Onprem-resources/enapso-deploy-svc.yaml
+- Ingress rules file Onprem-resources/enapso-ing.yaml (if using ingress)
 
 ## Step-by-step Guide
 1. Create Docker Registry Secret
@@ -43,10 +52,10 @@ graphdb_namedGraph: http://ont.enapso.com/enapso-sparql-templates
 Adjust the data according to your setup.
 
 3. Apply YAML File for Deployments and Services
-Apply the YAML file sdk-deploy-svc.yaml for deployments and services. Run the following command:
+Apply the YAML file enapso-deploy-svc.yaml for deployments and services. Run the following command:
 
 ```
-kubectl apply -f sdk-deploy-svc.yaml
+kubectl apply -f enapso-deploy-svc.yaml
 ```
 
 This will pull all the images from the registry with the secret you created and run them in your Kubernetes environment. The ports on which the services are running have already being set up here. You can modify the number of replicas as per your needs. You can also set the services to clusterIP type if you require that.
@@ -63,7 +72,7 @@ kubectl get pods
 This should show all the pods are running. If there's any error, please contact your support team.
 
 5. Set up Ingress Rules
-Set up the ingress rules with the file sdk-ing.yaml. If you're using the AWS Application Load Balancer (ALB), the rules should be set up accordingly. If you're using ingress, you can take over the rules and specify your own basepath to reach the services. The ports are already configured in it.
+Set up the ingress rules with the file enapso-ing.yaml. If you're using the AWS Application Load Balancer (ALB), the rules should be set up accordingly. If you're using ingress, you can take over the rules and specify your own basepath to reach the services. The ports are already configured in it.
 
 ## Conclusion
 You have now successfully deployed SDK services on your Kubernetes platform! If you have any questions or concerns, please contact your support team.
