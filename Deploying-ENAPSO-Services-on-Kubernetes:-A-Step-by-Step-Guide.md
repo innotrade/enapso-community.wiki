@@ -17,8 +17,30 @@ Make sure to adjust the data in the enapso-config.yaml file according to your se
 - Config map file Onprem-resources/enapso-config.yaml
 - YAML file for deployments and services Onprem-resources/enapso-deploy-svc.yaml
 - Ingress rules file Onprem-resources/enapso-ing.yaml (if using ingress)
+- GraphDB YAML file Onprem-resources/enapso-graphdb-deploy-svc-pvc.yaml
+
 
 ## Step-by-step Guide
+
+
+Deploy GraphDB
+Apply the GraphDB YAML file enapso-graphdb-deploy-svc-pvc.yaml using the following command:
+
+
+```
+kubectl apply -f enapso-graphdb-deploy-svc-pvc.yaml
+
+```
+
+This will deploy the GraphDB container, service, and storage claim.
+
+######  Important
+After deploying GraphDB, create an initial tenant with a name of your choice (for example, `enapso-system`), and set the credentials in the `enapso-config.yaml` file. **The repository name, username, and password should be passed in the `enapso-config.yaml` file for later use. This is important for connecting to the GraphDB.**
+
+
+
+# Steps
+
 1. Create Docker Registry Secret
 To create the Docker registry secret, run the following kubectl command:
 
