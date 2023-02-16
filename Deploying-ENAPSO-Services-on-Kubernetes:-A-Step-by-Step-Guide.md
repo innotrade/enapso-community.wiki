@@ -140,4 +140,3 @@ Set up the ingress rules with the file enapso-ing.yaml. If you're using the AWS 
 You have now successfully deployed SDK services on your Kubernetes platform! If you have any questions or concerns, please contact your support team.
 
 
-[Child Page 1](./childpage)
