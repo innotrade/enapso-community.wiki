@@ -8,7 +8,7 @@ Before you start, make sure you have the following:
 - Knowledge of the `kubectl` command line tool
 - Helm 
 - Docker registry access token
-- ENAPSO files located in the "onprem-resources" folder at the root of the repository:
+- ENAPSO files located in the "onprem-resources/kubernetes" folder at the root of the repository:
   - enapso-config.yaml
   - enapso-deploy-svc.yaml
   - enapso-ing.yaml (if using ingress)
@@ -21,10 +21,10 @@ Before you start, make sure you have the following:
 - Access to a Kubernetes platform
 - Knowledge of kubectl command line tool
 - Docker registry access token
-- Config map file onprem-resources/enapso-config.yaml
-- YAML file for deployments and services onprem-resources/enapso-deploy-svc.yaml
-- Ingress rules file onprem-resources/enapso-ing.yaml (if using ingress)
-- GraphDB YAML file onprem-resources/graphdb/enapso-graphdb-deploy-svc-pvc.yaml
+- Config map file onprem-resources/kubernetes/enapso-config.yaml
+- YAML file for deployments and services onprem-resources/kubernetes/enapso-deploy-svc.yaml
+- Ingress rules file onprem-resources/kubernetes/enapso-ing.yaml (if using ingress)
+- GraphDB YAML file onprem-resources/kubernetes/graphdb/enapso-graphdb-deploy-svc-pvc.yaml
 
 
 ## Step-by-step Guide
@@ -38,7 +38,7 @@ To deploy GraphDB, follow these steps:
 
 
 ```
-kubectl apply -f ./onprem-resources/graphdb/graphdb-deploy-svc-pvc.yaml
+kubectl apply -f ./onprem-resources/kubernetes/graphdb/graphdb-deploy-svc-pvc.yaml
 
 ```
 
@@ -47,7 +47,7 @@ Version 10.0.3 will be used and the volume will be mounted with the PVC. A servi
 
 2. (Optional) If you want to use the initial data provided for GraphDB, copy the data to your running pod and it will be stored in your PVC with the following command:
 ```
-kubectl cp ./onprem-resources/graphdb/data <namespace>/<pod>:/opt/graphdb/
+kubectl cp ./onprem-resources/kubernetes/graphdb/data <namespace>/<pod>:/opt/graphdb/
 ```
 Replace `<namespace>` with your namespace and `<pod>` with the name of your running GraphDB pod.
 
@@ -91,7 +91,7 @@ kubectl create secret docker-registry gitlab-registry-enapso-sdk  --namespace <N
 Here, replace the <SECRET_NAME> ( you could set it as gitlab-registry-enapso-sdk as it would be the same in the enapso-deploy-svc) and <NAMESPACE> placeholders with your desired values. <DOCKER_SERVER> is the registry server ('19459-gitlab-85d53-registry.nws.netways.de' ), and <DOCKER_USERNAME> and <DOCKER_PASSWORD> should be set to your access token credentials.
 
 2. Set up Config Map File
-Set up the ./onprem-resources/enapso-config.yaml file with the necessary configurations for your setup. Here's an example configuration:
+Set up the ./onprem-resources/kubernetes/enapso-config.yaml file with the necessary configurations for your setup. Here's an example configuration:
 
 ```
 host: localhost/[yourhost]
@@ -117,7 +117,7 @@ Adjust the data according to your setup.
 Apply the YAML file enapso-deploy-svc.yaml for deployments and services. Run the following command:
 
 ```
-kubectl apply -f ./onprem-resources/enapso-deploy-svc.yaml
+kubectl apply -f ./onprem-resources/kubernetes/enapso-deploy-svc.yaml
 ```
 
 This will pull all the images from the registry with the secret you created and run them in your Kubernetes environment. The ports on which the services are running have already being set up here. You can modify the number of replicas as per your needs. You can also set the services to clusterIP type if you require that.
