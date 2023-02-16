@@ -29,7 +29,7 @@ Replace `<your username>` and `<your password>` with your desired username and p
 ## Installing Keycloak
 To install Keycloak, follow these steps:
 
-1. Use the `deploy-svc.yaml` file included in this repository as a template for your deployment and service for Keycloak.
+1. Use the `onprem-resources/keycloack/deploy-svc.yaml` file included in this repository as a template for your deployment and service for Keycloak.
 
 2. In the deployment section of the file, set the following environmental variables according to your setup:
 - `DB_VENDOR`: Set this to `POSTGRES`.
