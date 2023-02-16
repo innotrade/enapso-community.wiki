@@ -2,8 +2,8 @@ Welcome to the ENAPSO Community SDK Wiki! Here you will find comprehensive infor
 
 To get started, we recommend exploring the following pages:
 
-[Deploying Keycloak and Postgres for ENAPSO Services
-](./ENAPSO-Platform-Services-on-On-Premises-Solutions-with-Kubernetes-and-Docker-Compose) : This covers deploy onprem solutions
+[ENAPSO Platform Services on On-Premises Solutions
+](./ENAPSO-Platform-Services-on-On-Premises-Solutions-with-Kubernetes-and-Docker-Compose) : Compose guides the deployment of ENAPSO Services on on-premises solutions using the orchestration capabilities of Kubernetes and the containerization of Docker Compose for efficient and scalable management.
 
 
 
