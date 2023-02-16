@@ -1,4 +1,5 @@
-Welcome to the ENAPSO Community SDK Wiki! Here you will find comprehensive information and guidance for using the ENAPSO Community SDK to create, manage, and query your own knowledge graph data.
+Welcome to the ENAPSO Community Wiki! 
+Here you will find comprehensive information and guidance for using the ENAPSO Community to create, manage, and query your own knowledge graph data.
 
 To get started, we recommend exploring the following pages:
 
@@ -7,3 +8,4 @@ To get started, we recommend exploring the following pages:
 
 
 
+[Using the ENAPSO Services APIs with Postman](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments)
