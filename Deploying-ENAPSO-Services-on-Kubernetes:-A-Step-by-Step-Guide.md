@@ -56,7 +56,8 @@ Note: After deploying GraphDB, it's important to create an initial tenant with a
 
 
 ## Deploying Keycloak
-For deploying Keycloak, please refer to the following wiki page: https://github.com/innotrade/enapso-community/wiki/Deploying-Keycloak-and-Postgres-on-Kubernetes-for-ENAPSO-Services
+For deploying Keycloak, please refer to the [Deploying Keycloak and Postgres on Kubernetes for ENAPSO Services](https://github.com/innotrade/enapso-community/wiki/Deploying-Keycloak-and-Postgres-on-Kubernetes-for-ENAPSO-Services) guide.
+
 
 **Note**: Make sure to set the Keycloak host in the `enapso-config.yaml` file according to your setup after deploying Keycloak.
 
