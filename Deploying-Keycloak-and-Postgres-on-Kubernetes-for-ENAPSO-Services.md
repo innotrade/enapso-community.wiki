@@ -48,7 +48,7 @@ To install Keycloak, follow these steps:
 4. Apply the deployment and service YAML file by running the following command:
 
 ```
-kubectl apply -f onprem-resources/keycloack/deploy-svc.yaml
+kubectl apply -f onprem-resources/keycloack/keycloak-deploy-svc.yaml
 ```
 
 5. To make Keycloak reachable from the internet, create an ingress rule by using the example in the `onprem-resources/keycloack/keycloak-ing.yaml` file. The specifics of this rule will depend on your environment.
