@@ -7,12 +7,3 @@ To get started, we recommend exploring the following pages:
 
 
 
-[Authentication and Authorization](https://yourwiki.com/authentication-authorization) : This covers how to authenticate and authorize requests with ENAPSO.
-
-- [Individual Management](https://yourwiki.com/individual-management): Learn how to create, read, search, modify, and delete individuals and their relations in the Knowledge Graph.
-- [Ontology Management](https://yourwiki.com/ontology-management): Understand how to manage classes, properties, and annotations, taxonomies, relations and restrictions.
-- [Graph Database Management](https://yourwiki.com/graph-database-management): Discover how to manage repositories, named graphs, users, permissions, and roles, upload and download ontologies.
-- [SPARQL Assistant](https://yourwiki.com/sparql-assistant): Learn how to generate automatic complex SPARQL query and update commands.
-- [API Assistant](https://yourwiki.com/api-assistant): Learn how to manage the high-level routes for the REST API (CRUD endpoints) for classes and individuals and OpenAPI generation.
-- [Cache Management](https://yourwiki.com/cache-management): Understand how to speed up query generators and queries, cache distribution.
-
