@@ -5,8 +5,6 @@ To get started, we recommend exploring the following pages:
 [Deploying Keycloak and Postgres for ENAPSO Services
 ](./ENAPSO-Platform-Services-on-On-Premises-Solutions-with-Kubernetes-and-Docker-Compose) : This covers deploy onprem solutions
 
-- [Child Page 1](./ChildPage1)
-
 
 
 [Authentication and Authorization](https://yourwiki.com/authentication-authorization) : This covers how to authenticate and authorize requests with ENAPSO.
