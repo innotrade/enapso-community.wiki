@@ -54,9 +54,11 @@ Replace `<namespace>` with your namespace and `<pod>` with the name of your runn
 
 Note: After deploying GraphDB, it's important to create an initial tenant with a name (for example, enapso-system) and set the credentials in the enapso-config.yaml file. The repository name, username, and password should be passed in the enapso-config.yaml file for later use. However, if you import the initial data provided with this guide, it already includes the enapso-system repository and a demo-tenant repository for you to get started quickly. Alternatively, you can manually create your own repository and upload data in it by opening the GraphDB port securely so that only your specific IP can access its frontend and creating the repository "demo-tenant" and "enapso-system"
 
+
 ## Deploying Keycloak
+For deploying Keycloak, please refer to the following wiki page: https://github.com/innotrade/enapso-community/wiki/Deploying-Keycloak-and-Postgres-on-Kubernetes-for-ENAPSO-Services
 
-
+**Note**: Make sure to set the Keycloak host in the `enapso-config.yaml` file according to your setup after deploying Keycloak.
 
 
 ## Deploying Redis
