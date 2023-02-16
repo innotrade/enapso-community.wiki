@@ -8,4 +8,4 @@ To get started, we recommend exploring the following pages:
 
 
 
-[Using the ENAPSO Services APIs with Postman](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments)
+[Using the ENAPSO Services APIs with Postman](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments) : Using the ENAPSO Services APIs with Postman involves importing Postman collections and environments to simplify and streamline the testing and development process for ENAPSO Services APIs
