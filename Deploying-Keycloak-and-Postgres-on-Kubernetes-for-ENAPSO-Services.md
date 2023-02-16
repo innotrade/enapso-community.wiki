@@ -29,7 +29,7 @@ Replace `<your username>` and `<your password>` with your desired username and p
 ## Installing Keycloak
 To install Keycloak, follow these steps:
 
-1. Use the `onprem-resources/keycloack/keycloak-deploy-svc.yaml` file included in this repository as a template for your deployment and service for Keycloak.
+1. Use the `onprem-resources/kubernetes/keycloack/keycloak-deploy-svc.yaml` file included in this repository as a template for your deployment and service for Keycloak.
 
 2. In the deployment section of the file, set the following environmental variables according to your setup:
 - `DB_VENDOR`: Set this to `POSTGRES`.
@@ -48,10 +48,10 @@ To install Keycloak, follow these steps:
 4. Apply the deployment and service YAML file by running the following command:
 
 ```
-kubectl apply -f onprem-resources/keycloack/keycloak-deploy-svc.yaml
+kubectl apply -f onprem-resources/kubernetes/keycloack/keycloak-deploy-svc.yaml
 ```
 
-5. To make Keycloak reachable from the internet, create an ingress rule by using the example in the `onprem-resources/keycloack/keycloak-ing.yaml` file. The specifics of this rule will depend on your environment.
+5. To make Keycloak reachable from the internet, create an ingress rule by using the example in the `onprem-resources/kubernetes/keycloack/keycloak-ing.yaml` file. The specifics of this rule will depend on your environment.
 
 ## Importing the Initial Tenant
 To import the initial tenant for Keycloak
@@ -59,7 +59,7 @@ To import the initial tenant for Keycloak
 ## Importing the Initial Tenant
 To import the initial tenant for Keycloak, follow these steps:
 
-1. Use the `onprem-resources/keycloack/demo-tenant.json` file included in this repository as the initial realm for your Keycloak instance.
+1. Use the `onprem-resources/kubernetes/keycloack/demo-tenant.json` file included in this repository as the initial realm for your Keycloak instance.
 
 2. Log in to the Keycloak frontend and navigate to the import section on the left side.
 
