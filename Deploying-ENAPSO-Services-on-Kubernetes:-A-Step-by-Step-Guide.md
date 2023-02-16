@@ -38,7 +38,7 @@ To deploy GraphDB, follow these steps:
 
 
 ```
-kubectl apply -f ./onprem-resources/graphdb/enapso-graphdb-deploy-svc-pvc.yaml
+kubectl apply -f ./onprem-resources/graphdb/graphdb-deploy-svc-pvc.yaml
 
 ```
 
