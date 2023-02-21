@@ -18,7 +18,7 @@ Before you start the installation process, please make sure that you have Docker
 2. Navigate to the onprem-resources/docker directory:
 
     ```
-    cd enapso-ontologies/onprem-resources/docker
+    cd enapso-community/onprem-resources/docke
     ```
 
 3. Update the .env file:
