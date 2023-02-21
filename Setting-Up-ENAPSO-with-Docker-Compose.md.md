@@ -32,15 +32,16 @@ The `.env` file contains the default credentials that can be used for GraphDB, K
   - `security_authentication`: The security is currently setup with Keycloak, this could later be changed to some other IAM after setting it up.
   - `security_authorization`: The security is currently setup with Keycloak, this could later be changed to some other IAM after setting it up.
   - `graphdb_cache`: The graphdb cache is setup as local as it uses redis to maintain the same cache in all the services.
-  - `graphdb_dbUrl`: This is the GraphDB URL which would be setup as your service name of the GraphDB such as `http://<servicename>:7200`. In this case, our service to GraphDB is called graphdb therefore it becomes `http://graphdb:7200`.
+  - `graphdb_dbUrl`: This is the GraphDB URL which would be setup as your container of the GraphDB such as `http://<servicename>:7200`. In this case, our container of GraphDB is called graphdb therefore it becomes `http://graphdb:7200`.
   - `graphdb_triplestore`: This is the kind of triple store that is being used.
   - `graphdb_schema`: This is the initial schema (GraphDB repository) that you would want to use in the initial mode.
   - `graphdb_user` and `graphdb_pass`: These are the credentials of GraphDB.
   - `postgres_db`: This is the name of the database that was set in the Postgres earlier.
   - `postgres_user` and `postgres_password`: These are the credentials of Postgres.
-  - `keycloak_host`: This is the Keycloak host address according to its service name. In this case, the service name is “Keycloak”.
+  - `keycloak_host`: This is the Keycloak host address according to its container name. In this case, the container name is “Keycloak”.
   - `keycloak_frontend_url`: This is the Keycloak frontend URL at which you would be able to see your Keycloak dashboard. The URL at which this is accessed would be provided here for Keycloak security reasons.
-  - `redis_host`, `redis_port`, and `redis_password`: These are the credentials of Redis.
+  - `redis_host`: This is the Redis host mainly the container name of the redis.
+  - `redis_port`, and `redis_password`: These are the credentials of Redis.
   - `graphdb_namedGraph`: This is set for the default named graph set for the view management service.
 
 4. Login to GitLab Container Registry:
