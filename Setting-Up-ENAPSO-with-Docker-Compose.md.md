@@ -12,7 +12,7 @@ Before you start the installation process, please make sure that you have Docker
 1. Clone the ENAPSO repository:
 
     ```
-    git clone https://github.com/enapso/enapso-ontologies.git
+    git clone https://github.com/innotrade/enapso-community.git
     ```
 
 2. Navigate to the onprem-resources/docker directory:
