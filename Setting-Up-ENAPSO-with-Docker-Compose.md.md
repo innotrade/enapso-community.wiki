@@ -34,7 +34,7 @@ The `.env` file contains the default credentials that can be used for GraphDB, K
   - `graphdb_cache`: The graphdb cache is setup as local as it uses redis to maintain the same cache in all the services.
   - `graphdb_dbUrl`: This is the GraphDB URL which would be setup as your service name of the GraphDB such as http:<servicename>:7200. In this case, our service to GraphDB is called GraphDB.
   - `graphdb_triplestore`: This is the kind of triple store that is being used.
-  - `graphdb_schema`: This is the initial schema (GraphDB repository) that you would want to use in the dev mode.
+  - `graphdb_schema`: This is the initial schema (GraphDB repository) that you would want to use in the initial mode.
   - `graphdb_user` and `graphdb_pass`: These are the credentials of GraphDB.
   - `postgres_db`: This is the name of the database that was set in the Postgres earlier.
   - `postgres_user` and `postgres_password`: These are the credentials of Postgres.
