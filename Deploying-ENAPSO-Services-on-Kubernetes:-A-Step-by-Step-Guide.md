@@ -101,7 +101,7 @@ security_authorization: keycloak
 graphdb_cache: local
 graphdb_dbUrl: http://graphdb:7200/
 graphdb_triplestore: graphdb
-graphdb_schema: Test
+graphdb_schema: enapso-system
 graphdb_user: admin
 graphdb_pass: root
 keycloak_host: http://keycloak:8080/
