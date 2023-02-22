@@ -39,7 +39,6 @@ To deploy GraphDB, follow these steps:
 
 ```
 kubectl apply -f ./onprem-resources/kubernetes/graphdb/graphdb-deploy-svc-pvc.yaml
-
 ```
 
 This will deploy the GraphDB container, service, and storage claim.
@@ -127,7 +126,6 @@ Verify that all the pods are running with the following command:
 
 ```
 kubectl get pods
-
 ```
 
 
