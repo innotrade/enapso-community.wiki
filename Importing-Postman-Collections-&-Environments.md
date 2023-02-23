@@ -33,4 +33,5 @@ Click the link and choose "Save As" to download the file.
 ![Postman_LGTCSvDh92](https://user-images.githubusercontent.com/36273585/206678560-9aff0d57-b230-4320-beaa-fccd52585a95.png)
 
 
+Now you are ready to use the APIs. (Refer to [this page](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments))
 We hope these steps make it easier for you to use the ENAPSO Services APIs with Postman. If you have any questions, please don't hesitate to contact us.
