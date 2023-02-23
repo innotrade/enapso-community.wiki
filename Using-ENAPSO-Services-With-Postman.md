@@ -4,6 +4,7 @@ This document provides a comprehensive guide on how to use ENAPSO services with 
 
 ## 1. Logging In
 To use the APIs, first set up the environment, either local or custom. Then, send the login request to authenticate.
+![Postman_hjstPyzomq](https://user-images.githubusercontent.com/36273585/220961514-6b92710a-ec9b-4d1f-a6b4-6e3fe4515c4c.png)
 
 ## 2. Uploading Custom Ontology
 To upload a custom ontology, use the GraphDB management service and the "Upload Ontology from a File" route. In this use case, the "dotnetpro" file will be used. To upload, select the ontology file in the request body, specify its format as "application/rdf+xml", and set its context and baseIRI.
