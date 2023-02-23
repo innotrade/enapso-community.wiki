@@ -4,6 +4,7 @@ This document provides a comprehensive guide on how to use ENAPSO services with 
 
 ## 1. Logging In
 To use the APIs, first set up the environment, either local or custom. Then, send the login request to authenticate.
+
 ![Postman_hjstPyzomq](https://user-images.githubusercontent.com/36273585/220961514-6b92710a-ec9b-4d1f-a6b4-6e3fe4515c4c.png)
 
 ## 2. Uploading Custom Ontology
