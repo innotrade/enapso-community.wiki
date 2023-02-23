@@ -1,6 +1,6 @@
 # Using ENAPSO Services with Postman
 
-This document provides a guide on how to use ENAPSO services with Postman for knowledge graph operations. Before starting, make sure that your Postman collections and environments are set up.
+This document provides a guide on how to use ENAPSO services with Postman for knowledge graph operations. Before starting, make sure that your Postman collections and environments are set up. (Refer to [this link](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments))
 
 ## 1. Logging In
 To use the APIs, first set up the environment, either local or custom. Then, send the login request to authenticate.
