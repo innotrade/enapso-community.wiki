@@ -6,7 +6,7 @@ Here, you'll find all the information you need to effectively use the ENAPSO Com
 
 
 
-- [Using the ENAPSO Services APIs with Postman](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments): Streamline the testing and development process for ENAPSO Services APIs by importing Postman collections and environments.
+- [Importing Postman Collections and Environments](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments): Streamline the testing and development process for ENAPSO Services APIs by importing Postman collections and environments.
 
 
 
