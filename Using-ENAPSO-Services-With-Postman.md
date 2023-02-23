@@ -8,7 +8,7 @@ To use the APIs, first set up the environment, either local or custom. Then, sen
 ![Postman_hjstPyzomq](https://user-images.githubusercontent.com/36273585/220961514-6b92710a-ec9b-4d1f-a6b4-6e3fe4515c4c.png)
 
 ## 2. Uploading Custom Ontology
-To upload a custom ontology, use the GraphDB management service and the "Upload Ontology from a File" route. In this use case, the [ "dotnetpro"](https://raw.githubusercontent.com/innotrade/enapso-community/main/dotnetpro_demo_ontology.owl) (Right-click and save as file in your downloads directory on your computer ) this file will be used. To upload, select the ontology file in the request body, specify its format as "application/rdf+xml", and set its context and baseIRI.
+To upload a custom ontology, use the GraphDB management service and the "Upload Ontology from a File" route. In this use case, the [DotNetPro](https://raw.githubusercontent.com/innotrade/enapso-community/main/dotnetpro_demo_ontology.owl) ( Right-click and save link as and download the file in your downloads directory on your computer) this file will be used To upload the ontology, select the ontology file in the request body, specify its format as "application/rdf+xml", and set its context and baseIRI.
 
 ![Postman_vyqrRsjOJe](https://user-images.githubusercontent.com/36273585/220962050-f1afed52-154f-4c69-9092-2f248f365ace.png)
 
