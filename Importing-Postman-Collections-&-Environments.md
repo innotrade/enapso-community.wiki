@@ -34,4 +34,5 @@ Click the link and choose "Save As" to download the file.
 
 
 Now you are ready to use the APIs. (Refer to [this page](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments))
+
 We hope these steps make it easier for you to use the ENAPSO Services APIs with Postman. If you have any questions, please don't hesitate to contact us.
