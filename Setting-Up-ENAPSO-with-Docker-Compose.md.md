@@ -65,10 +65,10 @@ docker-compose up -d
 
 ## Conclusion
 
-In this conclusion, we want to update that after running the solution, users can download the local postman environment from [this link](https://raw.githubusercontent.com/innotrade/enapso-community/main/onprem-resources/Local.postman_environment.json)
+In this conclusion, we want to update that after running the solution, users can download the local postman environment from [this link](https://raw.githubusercontent.com/innotrade/enapso-community/main/onprem-resources/Local.postman_environment.json) (To download, open the link and select "Save As" to save the file postman environment and start running it.
+)
 
 
-To download, open the link and select "Save As" to save the file postman environment and start running it.
 
 Also, users can follow [this link](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments) for further information on how to import the collections and environments:
 
