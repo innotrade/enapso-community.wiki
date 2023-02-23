@@ -2,7 +2,7 @@
 
 To start using the ENAPSO Services APIs, you'll need to import the provided Postman collections and environment files. Here are the steps:
 
-1. Download the Postman collections from the links below:
+1. Download the Postman collections and appropriate environment from the links below:
 Click the link and choose "Save As" to download the file.
 
 - [ENAPSO Postman Collection](https://raw.githubusercontent.com/innotrade/enapso-community/main/ENAPSO.postman_collection.json)
