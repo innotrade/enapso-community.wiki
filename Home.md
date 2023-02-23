@@ -9,5 +9,6 @@ Here, you'll find all the information you need to effectively use the ENAPSO Com
 - [Importing Postman Collections and Environments](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments): Streamline the testing and development process for ENAPSO Services APIs by importing Postman collections and environments.
 
 
+- [Using ENAPSO Services With POSTMAN ](./Using-ENAPSO-Services-With-Postman): using postman
 
 - [ENAPSO Platform Services on On-Premises Solutions](./ENAPSO-Platform-Services-on-On-Premises-Solutions-with-Kubernetes-and-Docker-Compose): Deploy ENAPSO Services on your on-premises solution using Kubernetes orchestration and Docker Compose containerization for efficient and scalable management.
