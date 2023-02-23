@@ -1,0 +1,25 @@
+# Using ENAPSO Services with Postman
+
+This document provides a comprehensive guide on how to use ENAPSO services with Postman for knowledge graph operations. Before starting, make sure that your Postman collections and environments are set up.
+
+## 1. Logging In
+To use the APIs, first set up the environment, either local or custom. Then, send the login request to authenticate.
+
+## 2. Uploading Custom Ontology
+To upload a custom ontology, use the GraphDB management service and the "Upload Ontology from a File" route. In this use case, the "dotnetpro" file will be used. To upload, select the ontology file in the request body, specify its format as "application/rdf+xml", and set its context and baseIRI.
+
+## 3. Reading Individuals
+To read individuals from the environment, use the "Read Individuals" route in the Individual Management Service. In the request body, pass the IRI of the class. In response, all individuals of the class will be received.
+
+## 4. Creating Individuals
+To create individuals, use the "Create Individuals" route in the Individual Management Service. In the request body, pass the class for which individuals are to be created, along with the properties in records.
+
+## 5. Updating Individuals
+To update an existing individual, use the "Update Individual" route in the Individual Management Service. Pass the updated values in the request body.
+
+## 6. Deleting Individuals
+To delete individuals, use the "Delete Individuals" route in the Individual Management Service. Provide the class IRI and the IRI of the individual to be deleted in the request body.
+
+Note: Other routes are available for uploading the ontology through data or replacement, and for uploading ontology in different formats. However, the "Upload Ontology from a File" route was used in this use case.
+
+This guide provides a solid foundation for using ENAPSO services with Postman to perform knowledge graph operations.
