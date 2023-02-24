@@ -31,3 +31,4 @@ This documentation provides guidance for user management in both local and cloud
 
 
 Following these steps will enable admins to manage users in Enapso services in both local and cloud environments.
+However, if you want to learn more about the role structure in Enapso and how it can be used to manage user access and permissions, we recommend that you check out the ENAPSO [Keycloak Role Documentation](https://github.com/innotrade/enapso-community/wiki/ENAPSO-Keycloak-Role-Documentation) on GitHub. This documentation provides a comprehensive overview of the role structure in Enapso and is a valuable resource for anyone looking to dive deeper into user management.
