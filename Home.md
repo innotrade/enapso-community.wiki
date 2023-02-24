@@ -14,6 +14,6 @@ Here, you'll find all the information you need to effectively use the ENAPSO Com
 
 - [ENAPSO Platform Services on On-Premises Solutions](./ENAPSO-Platform-Services-on-On-Premises-Solutions-with-Kubernetes-and-Docker-Compose): Deploy ENAPSO Services on your on-premises solution using Kubernetes orchestration and Docker Compose containerization for efficient and scalable management.
 
-- [User Management and Access Control in ENAPSO](./ENAPSO-User-Management-and-Access-Control-in-ENAPSO): User Management and Access Control in ENAPSO.
+- [User Management and Access Control in ENAPSO](./ENAPSO-User-Management-and-Access-Control-in-ENAPSO): This documentation provides guidance for user management in both local and cloud environments for Enapso services.
 
-- [Keycloak Roles Documentation ENAPSO](./ENAPSO-Keycloak-Role-Documentation): This documentation provides an overview of the high-level and low-level roles available in the Keycloak environment of ENAPSO services.
+- [Keycloak Roles Documentation ENAPSO](./ENAPSO-Keycloak-Role-Documentation): This document provides an overview of the high-level and low-level roles available in the Keycloak environment of ENAPSO services.
