@@ -16,5 +16,4 @@ Here, you'll find all the information you need to effectively use the ENAPSO Com
 
 - [User Management and Access Control in ENAPSO](./ENAPSO-User-Management-and-Access-Control-in-ENAPSO): User Management and Access Control in ENAPSO.
 
-- [Keycloak Roles Documentation ENAPSO](./ENAPSO-Keycloak-Role-Documentation): Keycloak Roles Documentation ENAPSO
-
+- [Keycloak Roles Documentation ENAPSO](./ENAPSO-Keycloak-Role-Documentation): This documentation provides an overview of the high-level and low-level roles available in the Keycloak environment of ENAPSO services.
