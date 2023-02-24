@@ -2,7 +2,7 @@
 
 ## High-Level Roles
 
-We have provided a high-level role structure in the Keycloak environment of ENAPSO services. These could be assigned to the users directly, which would give them access to all the roles that are available in the high-level role.
+We have provided a high-level role structure in the Keycloak environment of ENAPSO services. These could be assigned to the users directly, which would give them access to a set of roles available.
 
 We provide three high-level roles by default:
 - Tenant Admin
