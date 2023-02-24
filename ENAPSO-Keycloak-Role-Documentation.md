@@ -15,15 +15,15 @@ With this role, the user would be able to manage the tenants in the environment,
 
 ### Standard
 
-With this role, the user would be able to use all the API routes of the coreplus-server, as this high-level role contains all the roles of every API available in the coreplus-server.
+With this role, the user would be able to use all the API routes of the ENAPSO services, as this high-level role contains all the roles of every API available in the ENAPSO services.
 
 ### Reader
 
-With this role, the user would be able to access all the Jupyter Lab functionality, as it consists of all the reader roles.
+With this role, the user would be able to access all the read functionality routes, as it consists of all the reader roles.
 
 ## Low-Level Roles
 
-Roles and grouping names of roles are defined on the following Confluence page: [ENAPSO Platform Services](https://enapso.atlassian.net/wiki/spaces/EPS/overview) against each capability name in column name Role name and Role Grouping.
+Roles and grouping names of roles are defined on the following:
 
 The following table shows the low-level role structure:
 
@@ -104,7 +104,14 @@ The following table shows the low-level role structure:
 |                               |                       | unregister-tenant                             | Send request to delete the existing Keycloak realm and repository in the GraphDB which are registered for that tenant.                                  |
 
 
+## Conclusion
 
+The Keycloak Roles Documentation provides a comprehensive overview of the high-level and low-level roles available in the Keycloak environment of ENAPSO services. 
+With the three high-level roles of Tenant Admin, Standard, and Reader, users can be assigned the necessary permissions to manage tenants, use API routes, and access the read functionality. 
+The mid-level/Role Group and low-level/capability in the table provide further customization options for role assignments.
+
+
+If you have any questions, please don't hesitate to contact us. you can also refer to the official [Keycloak documentation](https://wjw465150.gitbooks.io/keycloak-documentation/content/server_admin/topics/roles.html) for more information.
 
 
 
