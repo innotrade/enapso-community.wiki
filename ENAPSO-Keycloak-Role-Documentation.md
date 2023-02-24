@@ -27,8 +27,8 @@ Roles and grouping names of roles are defined on the following Confluence page: 
 
 The following table shows the low-level role structure:
 
-| Service                       | Roles Group           | Capability name & Role name                   | Description                                                                                                                                             |
-|-------------------------------|-----------------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Service**                   | **Roles Group**       | **Capability name & Role name**               | **Description**                                                                                                                                         |
+|:-----------------------------:|:---------------------:|:---------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------:|
 | Individual Management Service | individual-management | create-individual                             | Send request to create a new individual of a class.                                                                                                     |
 |                               |                       | read-individual                               | Send request to get data of all individuals of each class.                                                                                              |
 |                               |                       | update-individual                             | Send request to update data of an existing individual.                                                                                                  |
@@ -102,9 +102,6 @@ The following table shows the low-level role structure:
 |                               |                       | clear-database                                | Send request to clear all contexts available in GraphDB repository.                                                                                     |
 | Tenant Management Service     | tenant-management     | register-tenant                               | Send request to create a new Keycloak realm with unique id and create a repository in GraphDB for a new tenant.                                         |
 |                               |                       | unregister-tenant                             | Send request to delete the existing Keycloak realm and repository in the GraphDB which are registered for that tenant.                                  |
-
-
-
 
 
 
