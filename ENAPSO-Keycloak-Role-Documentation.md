@@ -23,9 +23,9 @@ With this role, the user would be able to access all the read functionality rout
 
 ## Low-Level Roles
 
-Roles and grouping names of roles are defined on the following:
+Roles and grouping names of roles are defined in the following table:
 
-The following table shows the low-level role structure:
+The following table shows the mid and low-level role structure:
 
 | **Service**                   | **Roles Group**       | **Capability name & Role name**               | **Description**                                                                                                                                         |
 |:-----------------------------:|:---------------------:|:---------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------:|
