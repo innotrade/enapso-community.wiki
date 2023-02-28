@@ -55,7 +55,11 @@ Replace <username> and <token> with your GitLab Container Registry credentials t
 
 5. Run the Docker Compose command:
 
+
 To run the ENAPSO Services on Prem solution, Please ensure that Docker is running on your machine. If it's not already running, please start Docker and then proceed with the following command:
+
+> **Note**
+> For Mac, you need to configure shared paths (enapso-community/onprem-resources/docker) from Docker -> Preferences... -> Resources -> File Sharing. This is required before running the command.
 
 ```
 docker-compose up -d
