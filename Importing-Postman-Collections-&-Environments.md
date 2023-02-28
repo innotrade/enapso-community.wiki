@@ -13,8 +13,6 @@ Click the link and choose "Save As" to download the file.
 
 ![Postman_iwfeuDAvGr](https://user-images.githubusercontent.com/36273585/206678263-cbacfac8-e546-4d82-9ec8-3a5d68b46b56.png)
 
-![Postman_BwBNf8x1hK](https://user-images.githubusercontent.com/36273585/206678299-a0f610ff-e8d7-4329-bf27-42f201fe479f.png)
-
 
 3. Once the collections are imported, you can choose which environment file to use. ENAPSO provides two default environments for local and cloud deployment.
 
