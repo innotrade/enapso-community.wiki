@@ -34,7 +34,7 @@ This command will start all the ENAPSO services.
 ## Using the Services
 * Download the local Postman environment from this [link](https://raw.githubusercontent.com/innotrade/enapso-community/main/onprem-resources/Local.postman_environment.json) and the collections from this [link](https://raw.githubusercontent.com/innotrade/enapso-community/main/ENAPSO.postman_collection.json) (Right Click the link and choose "Save As" to download the file in your download folder.).
 * Import the downloaded Postman environment and collection in Postman. To import Postman collections and environments, follow this [guide](https://github.com/innotrade/enapso-community/wiki/Importing-Postman-Collections-&-Environments).
-* Refer to this [guide](<guide>) for instructions on using the ENAPSO services with Postman.
+* Refer to this [guide](https://github.com/innotrade/enapso-community/wiki/Using-ENAPSO-Services-With-Postman) for instructions on using the ENAPSO services with Postman.
 
 ## Conclusion
 You have now successfully set up the ENAPSO Docker image on your on-premises system and can begin to build intelligent applications using the ENAPSO semantic web services.
