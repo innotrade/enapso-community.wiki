@@ -37,7 +37,7 @@ This command will start all the ENAPSO services.
 * Refer to this [guide](https://github.com/innotrade/enapso-community/wiki/Using-ENAPSO-Services-With-Postman) for instructions on using the ENAPSO services with Postman.
 
 ## Conclusion
-You have now successfully set up the ENAPSO Docker image on your on-premises system and can begin to build intelligent applications using the ENAPSO semantic web services.
+You have now successfully set up the ENAPSO Docker image on your on-premises system and can begin to build intelligent applications using the ENAPSO services.
 
 
 
